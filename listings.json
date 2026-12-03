@@ -2,9 +2,25 @@
   "zip": "77006",
   "city": "Houston, TX",
   "source": "https://bringatrailer.com/no-reserve/?sortby=location",
-  "updatedAt": "2026-12-02T15:49:30-06:00",
-  "updatedLabel": "Dec 2, 2026, 3:49 PM CT",
+  "updatedAt": "2026-12-03T15:46:13-06:00",
+  "updatedLabel": "Dec 3, 2026, 3:46 PM CT",
   "listings": [
+    {
+      "id": "2025-janus-halcyon-250",
+      "title": "9-Mile 2025 Janus Halcyon 250",
+      "url": "https://bringatrailer.com/listing/2025-janus-halcyon-250/",
+      "image": "photos/2025-janus-halcyon-250.jpg",
+      "bid": 500,
+      "bidLabel": "$500",
+      "bids": 1,
+      "timeLeft": "6 days",
+      "ends": "Thursday, Dec 10, 2026 at 1:46 PM CT",
+      "distanceMiles": 20,
+      "distanceLabel": "20 miles",
+      "location": "Houston, TX 77070",
+      "noReserve": true,
+      "description": "This 2025 Janus Halcyon 250 was a prize award in the Cayman Jack American Adventure Sweepstakes of December 2025, and the seller took delivery of the bike in December 2025. Powered by an air-cooled 229cc four-stroke single, the bike is fini… Houston, TX 77070; no-reserve."
+    },
     {
       "id": "2017-bmw-430i-coupe-2",
       "title": "2017 BMW 430i Coupe",
@@ -13,7 +29,7 @@
       "bid": 5000,
       "bidLabel": "$5,000",
       "bids": 5,
-      "timeLeft": "4 days",
+      "timeLeft": "3 days",
       "ends": "Monday, Dec 7, 2026 at 2:18 PM CT",
       "distanceMiles": 28,
       "distanceLabel": "28 miles",
@@ -29,13 +45,29 @@
       "bid": 13750,
       "bidLabel": "$13,750",
       "bids": 8,
-      "timeLeft": "3 days",
+      "timeLeft": "2 days",
       "ends": "Sunday, Dec 6, 2026 at 12:17 PM CT",
       "distanceMiles": 48,
       "distanceLabel": "48 miles",
       "location": "Willis, TX 77378",
       "noReserve": true,
       "description": "This 1971 Honda CB750 was purchased as a barn-find project in 2021 by the seller who subsequently disassembled and refurbished it the following year with work that included rebuilding its 736cc SOHC inline-four, repainting the bodywork Cand… Willis, TX 77378; no-reserve."
+    },
+    {
+      "id": "1998-ford-contour-9",
+      "title": "One-Owner 1998 Ford Contour SVT",
+      "url": "https://bringatrailer.com/listing/1998-ford-contour-9/",
+      "image": "photos/1998-ford-contour-9.jpg",
+      "bid": 0,
+      "bidLabel": "$0",
+      "bids": 0,
+      "timeLeft": "6 days",
+      "ends": "Thursday, Dec 10, 2026 at 2:03 PM CT",
+      "distanceMiles": 146,
+      "distanceLabel": "146 miles",
+      "location": "Austin, TX 78728",
+      "noReserve": true,
+      "description": "This 1998 Ford Contour SVT was purchased new by the current owner and it now shows 91k miles. Power is provided by a 2.5-liter DOHC V6 paired with a five-speed manual transaxle, and the car is finished in Silver Frost Metallic over black le… Austin, TX 78728; no-reserve."
     }
   ]
 }
