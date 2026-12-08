@@ -2,8 +2,8 @@
   "zip": "77006",
   "city": "Houston, TX",
   "source": "https://bringatrailer.com/no-reserve/?sortby=location",
-  "updatedAt": "2026-12-07T15:47:31-06:00",
-  "updatedLabel": "Dec 7, 2026, 3:47 PM CT",
+  "updatedAt": "2026-12-08T07:45:53-06:00",
+  "updatedLabel": "Dec 8, 2026, 7:45 AM CT",
   "listings": [
     {
       "id": "2025-janus-halcyon-250",
@@ -42,9 +42,9 @@
       "title": "One-Owner 1998 Ford Contour SVT",
       "url": "https://bringatrailer.com/listing/1998-ford-contour-9/",
       "image": "photos/1998-ford-contour-9.jpg",
-      "bid": 4498,
-      "bidLabel": "$4,498",
-      "bids": 7,
+      "bid": 5000,
+      "bidLabel": "$5,000",
+      "bids": 8,
       "timeLeft": "2 days",
       "ends": "Thursday, Dec 10, 2026 at 2:03 PM CT",
       "distanceMiles": 146,
