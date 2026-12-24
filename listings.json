@@ -2,9 +2,25 @@
   "zip": "77006",
   "city": "Houston, TX",
   "source": "https://bringatrailer.com/no-reserve/?sortby=location",
-  "updatedAt": "2026-12-23T15:49:42-06:00",
-  "updatedLabel": "Dec 23, 2026, 3:49 PM CT",
+  "updatedAt": "2026-12-24T07:49:37-06:00",
+  "updatedLabel": "Dec 24, 2026, 7:49 AM CT",
   "listings": [
+    {
+      "id": "2011-vespa-lxv-150-ie-2",
+      "title": "43-Mile 2011 Vespa LXV 150 i.e.",
+      "url": "https://bringatrailer.com/listing/2011-vespa-lxv-150-ie-2/",
+      "image": "photos/2011-vespa-lxv-150-ie-2.jpg",
+      "bid": 2550,
+      "bidLabel": "$2,550",
+      "bids": 5,
+      "timeLeft": "6 days",
+      "ends": "Wednesday, Dec 30, 2026 at 1:53 PM CT",
+      "distanceMiles": 24,
+      "distanceLabel": "24 miles",
+      "location": "League City, TX 77573",
+      "noReserve": true,
+      "description": "This 2011 Vespa LXV 150 i.e. was purchased new by the seller's neighbor who rode it 43 miles and then placed it in storage from 2011 until being purchased by the seller in July 2026. Recommissioning service in preparation for the sale inclu… League City, TX 77573; no-reserve."
+    },
     {
       "id": "1999-mercedes-benz-sl500-360",
       "title": "27k-Mile 1999 Mercedes-Benz SL500",
